@@ -1,4 +1,4 @@
-package com.indivaragroup.stream;
+package com.indivaragroup.pipeline;
 
 import java.util.List;
 import java.util.stream.Collectors;
